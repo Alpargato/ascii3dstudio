@@ -27,11 +27,3 @@ Es gratuito y no pide cuenta. El proyecto se queda en el navegador; la copia que
 2. Crea una forma, ajústala y exporta PNG o TXT. Guarda el JSON del proyecto.
 3. Hornea la vista si quieres retocarla en el taller de sprites.
 4. Las instrucciones están en la ayuda del editor y en los PDF de esta carpeta.
-
-## Publicar cambios en GitHub
-
-En este equipo, `Subir-GitHub.bat` (no se sube al repositorio) envía la carpeta a [github.com/Alpargato/ascii3dstudio](https://github.com/Alpargato/ascii3dstudio).
-
-Edita `ascii3d-editor.html` y copia el resultado a `index.html`. El HTML de origen, las notas de trabajo y el tutorial anterior no entran en el repositorio.
-
-Hace falta Git, y GitHub CLI (`gh`) con sesión iniciada si el repositorio todavía no existe.
