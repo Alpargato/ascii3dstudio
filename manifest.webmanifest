@@ -1,0 +1,19 @@
+{
+  "name": "ASCII3D Studio",
+  "short_name": "ASCII3D",
+  "description": "Escenas 3D, caracteres y sprites en el navegador.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "ascii3d-studio-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

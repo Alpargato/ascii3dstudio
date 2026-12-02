@@ -1,0 +1,9 @@
+# Ayuda local para publicar. No forma parte del repositorio público.
+Subir-GitHub.bat
+scripts/
+
+# Notas de trabajo y el HTML de origen. Lo que se publica es index.html.
+ASCII3D Studio 3.0.md
+ASCII3D-Studio-Tutorial.pdf
+ascii3d-editor.html
+_peek.py
